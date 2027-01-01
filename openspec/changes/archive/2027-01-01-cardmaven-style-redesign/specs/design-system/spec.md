@@ -2,12 +2,12 @@
 
 ## Purpose
 
-Defines the shared visual tokens, typography scale, surface hierarchy, and light/dark theme switching behavior so all Rewardive pages share a cohesive bold editorial fintech identity adapted to Rewardive's forest-green and electric-lime palette.
+Defines the shared visual tokens, typography scale, surface hierarchy, and light/dark theme switching behavior so all Rewardive pages share a cohesive bold editorial fintech identity adapted to Rewardive's forest-green and electric-lime palette with cool obsidian dark-mode neutrals.
 
 ## ADDED Requirements
 
 ### Requirement: Semantic color tokens adapt Card Maven's palette to Rewardive green
-The site SHALL define CSS custom properties for brand, highlight, surface, text, border, and editorial tile color roles in both light and dark modes, using forest green (`#14532d` light / `#0f3d22` dark) as the primary band, electric lime (`#c8f169` light / `#b5e34f` dark) as the highlight accent, and deep pine-ink (`#081710` light / `#040d09` dark) as the footer and dark surface color.
+The site SHALL define CSS custom properties for brand, highlight, surface, text, border, and editorial tile color roles in both light and dark modes, using forest/emerald green (`#14532d` light / `#15603a` dark) as the primary band, electric lime (`#c8f169` light / `#c4f05c` dark) as the highlight accent, and deep midnight/pine-ink (`#081710` light / `#06090e` dark) as the footer and dark surface color.
 
 #### Scenario: Light mode default palette renders brand tokens
 - **WHEN** the site loads in light mode
@@ -15,7 +15,7 @@ The site SHALL define CSS custom properties for brand, highlight, surface, text,
 
 #### Scenario: Dark mode palette maintains contrast and brand identity
 - **WHEN** the user activates dark mode
-- **THEN** the page background switches to deep charcoal-pine (`#07100c`), body text switches to high-contrast light ink, the hero band shifts to deeper forest green (`#0f3d22`), and the footer shifts to deeper pine-ink (`#040d09`)
+- **THEN** the page background switches to cool obsidian (`#0b0f14`), body text switches to crisp light ink (`#f4f7fa`), the hero band renders in rich emerald (`#15603a`), and the footer shifts to deep midnight ink (`#06090e`)
 
 ### Requirement: Editorial typography scale and font hierarchy
 The site SHALL load `Google Sans Flex` (with `Plus Jakarta Sans` and system sans fallbacks) for display headings and body text, and `JetBrains Mono` (with system monospace fallbacks) for tabular numeric values and MCC/code identifiers, applying tight negative tracking on display headings and `tabular-nums` on financial figures.
