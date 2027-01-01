@@ -20,70 +20,70 @@ import federalLogo from "@/components/images/banks/federal.svg";
 import rblLogo from "@/components/images/banks/rbl.svg";
 import standardcharteredLogo from "@/components/images/banks/standardchartered.svg";
 
+const networks = [
+  { name: "Visa", logo: visaLogo },
+  { name: "Mastercard", logo: mastercardLogo },
+  { name: "RuPay", logo: rupayLogo },
+  { name: "American Express", logo: amexLogo },
+];
+
+const banks = [
+  { name: "HDFC Bank", logo: hdfcLogo },
+  { name: "ICICI Bank", logo: iciciLogo },
+  { name: "SBI", logo: sbiLogo },
+  { name: "Axis Bank", logo: axisLogo },
+  { name: "Kotak", logo: kotakLogo },
+  { name: "IndusInd", logo: indusindLogo },
+  { name: "Yes Bank", logo: yesbankLogo },
+  { name: "IDFC First", logo: idfcLogo },
+  { name: "PNB", logo: pnbLogo },
+  { name: "Bank of Baroda", logo: bobLogo },
+  { name: "Canara Bank", logo: canaraLogo },
+  { name: "Union Bank", logo: unionbankLogo },
+  { name: "Federal Bank", logo: federalLogo },
+  { name: "RBL Bank", logo: rblLogo },
+  { name: "Standard Chartered", logo: standardcharteredLogo },
+];
+
 export function SupportedBanks() {
-  const networks = [
-    { name: "Visa", logo: visaLogo },
-    { name: "Mastercard", logo: mastercardLogo },
-    { name: "RuPay", logo: rupayLogo },
-    { name: "American Express", logo: amexLogo },
-  ];
-
-  const banksRow1 = [
-    { name: "HDFC Bank", logo: hdfcLogo },
-    { name: "ICICI Bank", logo: iciciLogo },
-    { name: "SBI", logo: sbiLogo },
-    { name: "Axis Bank", logo: axisLogo },
-    { name: "Kotak", logo: kotakLogo },
-    { name: "IndusInd", logo: indusindLogo },
-    { name: "Yes Bank", logo: yesbankLogo },
-  ];
-
-  const banksRow2 = [
-    { name: "IDFC First", logo: idfcLogo },
-    { name: "PNB", logo: pnbLogo },
-    { name: "Bank of Baroda", logo: bobLogo },
-    { name: "Canara Bank", logo: canaraLogo },
-    { name: "Union Bank", logo: unionbankLogo },
-    { name: "Federal Bank", logo: federalLogo },
-    { name: "RBL Bank", logo: rblLogo },
-    { name: "Standard Chartered", logo: standardcharteredLogo },
-  ];
-
   return (
-    <section className="bg-white px-8 py-20 lg:px-[120px]">
-      <div className="mx-auto max-w-7xl">
+    <section className="border-y border-rw-border bg-rw-surface-soft">
+      <div className="mx-auto max-w-[1180px] px-6 py-16 sm:py-20">
         {/* Header */}
-        <div className="mb-10 flex flex-col items-center gap-4 text-center">
-          <span className="text-[13px] font-semibold tracking-wider text-[#3D8A5A]">
+        <div className="mb-10 max-w-[680px]">
+          <p className="mb-3 text-[13px] font-semibold uppercase tracking-[0.08em] text-rw-band dark:text-rw-lime">
             Coverage
-          </span>
-          <h2 className="max-w-[650px] text-3xl font-bold leading-tight text-[#1A1918] sm:text-[44px]" style={{ letterSpacing: "-1.5px", lineHeight: 1.15 }}>
-            We track offers from all major banks and card networks
+          </p>
+          <h2 className="text-[32px] font-bold leading-[1.08] tracking-[-0.035em] text-rw-text sm:text-[42px]">
+            Offers tracked across major banks and networks
           </h2>
         </div>
 
-        {/* Card Networks */}
-        <div className="mb-12 flex flex-wrap items-center justify-center gap-12">
-          {networks.map((network, i) => (
-            <div key={i} className="flex h-16 items-center justify-center">
+        {/* Card Networks — clean soft-mist tile backing in dark mode */}
+        <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
+          {networks.map((network) => (
+            <div
+              key={network.name}
+              className="flex h-16 items-center justify-center rounded-[10px] border border-black/10 bg-white px-5 py-3 shadow-sm dark:border-white/10 dark:bg-[#e8edf2]"
+            >
               <Image
                 src={network.logo}
                 alt={network.name}
                 width={120}
                 height={60}
                 sizes="120px"
-                className="h-12 w-auto object-contain"
+                className="h-9 w-auto object-contain"
               />
             </div>
           ))}
         </div>
 
-        {/* Bank Logos Row 1 */}
-        <div className="mb-6 flex flex-wrap items-center justify-center gap-6">
-          {banksRow1.map((bank, i) => (
+        {/* Major Indian Banks — clean soft-mist tile backing in dark mode */}
+        <div className="grid grid-cols-3 gap-3 sm:grid-cols-5">
+          {banks.map((bank) => (
             <div
-              key={i}
-              className="flex h-14 w-24 items-center justify-center rounded-xl bg-[#FAFAFA] p-3"
+              key={bank.name}
+              className="flex h-14 items-center justify-center rounded-[10px] border border-black/10 bg-white px-3 py-2.5 shadow-sm dark:border-white/10 dark:bg-[#e8edf2]"
             >
               <Image
                 src={bank.logo}
@@ -91,26 +91,7 @@ export function SupportedBanks() {
                 width={80}
                 height={40}
                 sizes="80px"
-                className="h-8 w-auto object-contain"
-              />
-            </div>
-          ))}
-        </div>
-
-        {/* Bank Logos Row 2 */}
-        <div className="flex flex-wrap items-center justify-center gap-6">
-          {banksRow2.map((bank, i) => (
-            <div
-              key={i}
-              className="flex h-14 w-24 items-center justify-center rounded-xl bg-[#FAFAFA] p-3"
-            >
-              <Image
-                src={bank.logo}
-                alt={bank.name}
-                width={80}
-                height={40}
-                sizes="80px"
-                className="h-8 w-auto object-contain"
+                className="h-8 w-auto object-contain dark:mix-blend-multiply"
               />
             </div>
           ))}

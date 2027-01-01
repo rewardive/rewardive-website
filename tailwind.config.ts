@@ -9,6 +9,11 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ["var(--rw-font-sans)"],
+        heading: ["var(--rw-font-sans)"],
+        mono: ["var(--rw-font-mono)"],
+      },
       colors: {
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
@@ -43,6 +48,29 @@ const config: Config = {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
+        rw: {
+          band: "var(--rw-band)",
+          "band-hover": "var(--rw-band-hover)",
+          "on-band": "var(--rw-on-band)",
+          "on-band-2": "var(--rw-on-band-2)",
+          lime: "var(--rw-lime)",
+          "lime-hover": "var(--rw-lime-hover)",
+          "on-bright": "var(--rw-on-bright)",
+          deep: "var(--rw-deep)",
+          tint: "var(--rw-tint)",
+          coral: "var(--rw-coral)",
+          gold: "var(--rw-gold)",
+          bg: "var(--rw-bg)",
+          "surface-soft": "var(--rw-surface-soft)",
+          text: "var(--rw-text)",
+          "text-2": "var(--rw-text-2)",
+          muted: "var(--rw-muted)",
+          border: "var(--rw-border)",
+          "border-strong": "var(--rw-border-strong)",
+          "footer-text": "var(--rw-footer-text)",
+          "footer-muted": "var(--rw-footer-muted)",
+          "footer-border": "var(--rw-footer-border)",
+        },
         chart: {
           "1": "hsl(var(--chart-1))",
           "2": "hsl(var(--chart-2))",
@@ -55,6 +83,12 @@ const config: Config = {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
+        card: "12px",
+        control: "10px",
+      },
+      boxShadow: {
+        "rw-card": "var(--rw-card-shadow)",
+        "rw-float": "var(--rw-float-shadow)",
       },
       animation: {
         gradient: "gradient 8s linear infinite",
