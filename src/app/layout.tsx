@@ -49,6 +49,9 @@ export const metadata: Metadata = {
       "Find the best card for every purchase. Coupons and offers collected from HDFC, ICICI, SBI, Axis & more.",
     images: [logo.src],
   },
+  itunes: {
+    appId: "6756065738",
+  },
 };
 
 export default function RootLayout({
