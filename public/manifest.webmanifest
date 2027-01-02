@@ -1,0 +1,29 @@
+{
+  "name": "Rewardive",
+  "short_name": "Rewardive",
+  "description": "Find the best credit card for every purchase with public offers and UPI QR MCC scanning.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14532d",
+  "theme_color": "#14532d",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "prefer_related_applications": true,
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=app.rewardive",
+      "id": "app.rewardive"
+    }
+  ]
+}

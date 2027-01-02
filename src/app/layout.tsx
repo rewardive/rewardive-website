@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import { ThemeProvider } from "@/components/theme-provider";
+import { AndroidAppBanner } from "@/components/android-app-banner";
 import "./globals.css";
 import logo from "../components/images/logo.png";
 
@@ -52,6 +53,7 @@ export const metadata: Metadata = {
   itunes: {
     appId: "6756065738",
   },
+  manifest: "/manifest.webmanifest",
 };
 
 export default function RootLayout({
@@ -83,6 +85,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange={false}
         >
+          <AndroidAppBanner />
           {children}
         </ThemeProvider>
         {gaId && <GoogleAnalytics gaId={gaId} />}
